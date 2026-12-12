@@ -1,0 +1,9 @@
+command: ["python", "app.py"]
+env:
+  - name: DATA_SOURCE
+    value: "csv"
+  # For Unity Catalog mode: set DATA_SOURCE=uc, add a SQL warehouse resource, then:
+  # - name: DATABRICKS_HTTP_PATH
+  #   value: "/sql/1.0/warehouses/<id>"
+  # - name: UC_TABLE
+  #   value: "main.ev.ev_global"

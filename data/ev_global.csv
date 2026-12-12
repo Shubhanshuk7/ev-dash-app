@@ -1,0 +1,253 @@
+country,iso3,region,year,powertrain,ev_sales_k,ev_share_pct,ev_stock_k,public_chargers_k
+China,CHN,Asia Pacific,2015,BEV,170.1,0.8,170.1,56.7
+China,CHN,Asia Pacific,2015,PHEV,72.9,0.34,72.9,24.3
+China,CHN,Asia Pacific,2016,BEV,283.5,1.33,453.6,94.5
+China,CHN,Asia Pacific,2016,PHEV,121.5,0.57,194.4,40.5
+China,CHN,Asia Pacific,2017,BEV,510.3,2.39,963.9,170.1
+China,CHN,Asia Pacific,2017,PHEV,218.7,1.03,413.1,72.9
+China,CHN,Asia Pacific,2018,BEV,850.5,3.99,1814.4,283.5
+China,CHN,Asia Pacific,2018,PHEV,364.5,1.71,777.6,121.5
+China,CHN,Asia Pacific,2019,BEV,1247.4,5.85,3061.8,415.8
+China,CHN,Asia Pacific,2019,PHEV,534.6,2.51,1312.2,178.2
+China,CHN,Asia Pacific,2020,BEV,1984.5,9.31,5046.3,661.5
+China,CHN,Asia Pacific,2020,PHEV,850.5,3.99,2162.7,283.5
+China,CHN,Asia Pacific,2021,BEV,3402.0,15.96,8448.3,1134.0
+China,CHN,Asia Pacific,2021,PHEV,1458.0,6.84,3620.7,486.0
+China,CHN,Asia Pacific,2022,BEV,4536.0,21.28,12984.3,1512.0
+China,CHN,Asia Pacific,2022,PHEV,1944.0,9.12,5564.7,648.0
+China,CHN,Asia Pacific,2023,BEV,5670.0,26.6,18654.3,1890.0
+China,CHN,Asia Pacific,2023,PHEV,2430.0,11.4,7994.7,810.0
+United States,USA,North America,2015,BEV,32.8,0.22,32.8,4.45
+United States,USA,North America,2015,PHEV,9.2,0.06,9.2,1.25
+United States,USA,North America,2016,BEV,54.6,0.37,87.4,7.41
+United States,USA,North America,2016,PHEV,15.4,0.1,24.6,2.09
+United States,USA,North America,2017,BEV,98.3,0.67,185.6,13.34
+United States,USA,North America,2017,PHEV,27.7,0.19,52.4,3.76
+United States,USA,North America,2018,BEV,163.8,1.11,349.4,22.23
+United States,USA,North America,2018,PHEV,46.2,0.31,98.6,6.27
+United States,USA,North America,2019,BEV,240.2,1.63,589.7,32.6
+United States,USA,North America,2019,PHEV,67.8,0.46,166.3,9.2
+United States,USA,North America,2020,BEV,382.2,2.59,971.9,51.87
+United States,USA,North America,2020,PHEV,107.8,0.73,274.1,14.63
+United States,USA,North America,2021,BEV,655.2,4.45,1627.1,88.92
+United States,USA,North America,2021,PHEV,184.8,1.25,458.9,25.08
+United States,USA,North America,2022,BEV,873.6,5.93,2500.7,118.56
+United States,USA,North America,2022,PHEV,246.4,1.67,705.3,33.44
+United States,USA,North America,2023,BEV,1092.0,7.41,3592.7,148.2
+United States,USA,North America,2023,PHEV,308.0,2.09,1013.3,41.8
+Germany,DEU,Europe,2015,BEV,15.3,0.42,15.3,1.91
+Germany,DEU,Europe,2015,PHEV,11.1,0.3,11.1,1.39
+Germany,DEU,Europe,2016,BEV,25.5,0.7,40.8,3.19
+Germany,DEU,Europe,2016,PHEV,18.5,0.5,29.6,2.31
+Germany,DEU,Europe,2017,BEV,45.9,1.25,86.8,5.74
+Germany,DEU,Europe,2017,PHEV,33.3,0.91,62.8,4.16
+Germany,DEU,Europe,2018,BEV,76.6,2.09,163.3,9.57
+Germany,DEU,Europe,2018,PHEV,55.4,1.51,118.3,6.93
+Germany,DEU,Europe,2019,BEV,112.3,3.06,275.6,14.04
+Germany,DEU,Europe,2019,PHEV,81.3,2.22,199.6,10.16
+Germany,DEU,Europe,2020,BEV,178.6,4.87,454.3,22.33
+Germany,DEU,Europe,2020,PHEV,129.4,3.53,328.9,16.17
+Germany,DEU,Europe,2021,BEV,306.2,8.35,760.5,38.28
+Germany,DEU,Europe,2021,PHEV,221.8,6.05,550.7,27.72
+Germany,DEU,Europe,2022,BEV,408.3,11.14,1168.8,51.04
+Germany,DEU,Europe,2022,PHEV,295.7,8.06,846.4,36.96
+Germany,DEU,Europe,2023,BEV,510.4,13.92,1679.2,63.8
+Germany,DEU,Europe,2023,PHEV,369.6,10.08,1216.0,46.2
+United Kingdom,GBR,Europe,2015,BEV,10.6,0.54,10.6,1.24
+United Kingdom,GBR,Europe,2015,PHEV,3.5,0.18,3.5,0.41
+United Kingdom,GBR,Europe,2016,BEV,17.6,0.9,28.2,2.06
+United Kingdom,GBR,Europe,2016,PHEV,5.9,0.3,9.4,0.69
+United Kingdom,GBR,Europe,2017,BEV,31.7,1.62,59.9,3.71
+United Kingdom,GBR,Europe,2017,PHEV,10.6,0.54,20.0,1.24
+United Kingdom,GBR,Europe,2018,BEV,52.9,2.7,112.8,6.19
+United Kingdom,GBR,Europe,2018,PHEV,17.6,0.9,37.6,2.06
+United Kingdom,GBR,Europe,2019,BEV,77.6,3.96,190.4,9.07
+United Kingdom,GBR,Europe,2019,PHEV,25.9,1.32,63.5,3.02
+United Kingdom,GBR,Europe,2020,BEV,123.4,6.3,313.7,14.44
+United Kingdom,GBR,Europe,2020,PHEV,41.1,2.1,104.6,4.81
+United Kingdom,GBR,Europe,2021,BEV,211.5,10.8,525.2,24.75
+United Kingdom,GBR,Europe,2021,PHEV,70.5,3.6,175.1,8.25
+United Kingdom,GBR,Europe,2022,BEV,282.0,14.4,807.2,33.0
+United Kingdom,GBR,Europe,2022,PHEV,94.0,4.8,269.1,11.0
+United Kingdom,GBR,Europe,2023,BEV,352.5,18.0,1159.7,41.25
+United Kingdom,GBR,Europe,2023,PHEV,117.5,6.0,386.6,13.75
+France,FRA,Europe,2015,BEV,10.7,0.48,10.7,2.73
+France,FRA,Europe,2015,PHEV,4.6,0.21,4.6,1.17
+France,FRA,Europe,2016,BEV,17.8,0.81,28.6,4.55
+France,FRA,Europe,2016,PHEV,7.7,0.35,12.2,1.95
+France,FRA,Europe,2017,BEV,32.1,1.45,60.7,8.19
+France,FRA,Europe,2017,PHEV,13.8,0.62,26.0,3.51
+France,FRA,Europe,2018,BEV,53.5,2.41,114.2,13.65
+France,FRA,Europe,2018,PHEV,22.9,1.04,49.0,5.85
+France,FRA,Europe,2019,BEV,78.5,3.54,192.8,20.02
+France,FRA,Europe,2019,PHEV,33.7,1.52,82.6,8.58
+France,FRA,Europe,2020,BEV,124.9,5.63,317.7,31.85
+France,FRA,Europe,2020,PHEV,53.5,2.42,136.2,13.65
+France,FRA,Europe,2021,BEV,214.2,9.66,531.9,54.6
+France,FRA,Europe,2021,PHEV,91.8,4.14,228.0,23.4
+France,FRA,Europe,2022,BEV,285.6,12.88,817.5,72.8
+France,FRA,Europe,2022,PHEV,122.4,5.52,350.4,31.2
+France,FRA,Europe,2023,BEV,357.0,16.1,1174.5,91.0
+France,FRA,Europe,2023,PHEV,153.0,6.9,503.4,39.0
+Norway,NOR,Europe,2015,BEV,33.8,26.19,33.8,7.88
+Norway,NOR,Europe,2015,PHEV,4.6,3.57,4.6,1.08
+Norway,NOR,Europe,2016,BEV,42.2,32.74,76.0,9.86
+Norway,NOR,Europe,2016,PHEV,5.8,4.46,10.4,1.34
+Norway,NOR,Europe,2017,BEV,52.8,40.92,128.8,12.32
+Norway,NOR,Europe,2017,PHEV,7.2,5.58,17.6,1.68
+Norway,NOR,Europe,2018,BEV,63.4,49.1,192.2,14.78
+Norway,NOR,Europe,2018,PHEV,8.6,6.7,26.2,2.02
+Norway,NOR,Europe,2019,BEV,79.2,61.38,271.4,18.48
+Norway,NOR,Europe,2019,PHEV,10.8,8.37,37.0,2.52
+Norway,NOR,Europe,2020,BEV,89.8,69.56,361.2,20.94
+Norway,NOR,Europe,2020,PHEV,12.2,9.49,49.2,2.86
+Norway,NOR,Europe,2021,BEV,97.2,75.29,458.3,22.67
+Norway,NOR,Europe,2021,PHEV,13.2,10.27,62.5,3.09
+Norway,NOR,Europe,2022,BEV,101.4,78.57,559.7,23.65
+Norway,NOR,Europe,2022,PHEV,13.8,10.71,76.3,3.23
+Norway,NOR,Europe,2023,BEV,105.6,81.84,665.3,24.64
+Norway,NOR,Europe,2023,PHEV,14.4,11.16,90.7,3.36
+Netherlands,NLD,Europe,2015,BEV,3.2,0.76,3.2,3.24
+Netherlands,NLD,Europe,2015,PHEV,1.3,0.29,1.3,1.26
+Netherlands,NLD,Europe,2016,BEV,5.4,1.26,8.6,5.4
+Netherlands,NLD,Europe,2016,PHEV,2.1,0.49,3.4,2.1
+Netherlands,NLD,Europe,2017,BEV,9.7,2.27,18.4,9.72
+Netherlands,NLD,Europe,2017,PHEV,3.8,0.88,7.1,3.78
+Netherlands,NLD,Europe,2018,BEV,16.2,3.78,34.6,16.2
+Netherlands,NLD,Europe,2018,PHEV,6.3,1.47,13.4,6.3
+Netherlands,NLD,Europe,2019,BEV,23.8,5.54,58.3,23.76
+Netherlands,NLD,Europe,2019,PHEV,9.2,2.16,22.7,9.24
+Netherlands,NLD,Europe,2020,BEV,37.8,8.82,96.1,37.8
+Netherlands,NLD,Europe,2020,PHEV,14.7,3.43,37.4,14.7
+Netherlands,NLD,Europe,2021,BEV,64.8,15.12,160.9,64.8
+Netherlands,NLD,Europe,2021,PHEV,25.2,5.88,62.6,25.2
+Netherlands,NLD,Europe,2022,BEV,86.4,20.16,247.3,86.4
+Netherlands,NLD,Europe,2022,PHEV,33.6,7.84,96.2,33.6
+Netherlands,NLD,Europe,2023,BEV,108.0,25.2,355.3,108.0
+Netherlands,NLD,Europe,2023,PHEV,42.0,9.8,138.2,42.0
+Sweden,SWE,Europe,2015,BEV,2.5,1.08,2.5,0.72
+Sweden,SWE,Europe,2015,PHEV,1.7,0.72,1.7,0.48
+Sweden,SWE,Europe,2016,BEV,4.2,1.8,6.7,1.2
+Sweden,SWE,Europe,2016,PHEV,2.8,1.2,4.5,0.8
+Sweden,SWE,Europe,2017,BEV,7.6,3.24,14.3,2.16
+Sweden,SWE,Europe,2017,PHEV,5.0,2.16,9.5,1.44
+Sweden,SWE,Europe,2018,BEV,12.6,5.4,26.9,3.6
+Sweden,SWE,Europe,2018,PHEV,8.4,3.6,17.9,2.4
+Sweden,SWE,Europe,2019,BEV,18.5,7.92,45.4,5.28
+Sweden,SWE,Europe,2019,PHEV,12.3,5.28,30.2,3.52
+Sweden,SWE,Europe,2020,BEV,29.4,12.6,74.8,8.4
+Sweden,SWE,Europe,2020,PHEV,19.6,8.4,49.8,5.6
+Sweden,SWE,Europe,2021,BEV,50.4,21.6,125.2,14.4
+Sweden,SWE,Europe,2021,PHEV,33.6,14.4,83.4,9.6
+Sweden,SWE,Europe,2022,BEV,67.2,28.8,192.4,19.2
+Sweden,SWE,Europe,2022,PHEV,44.8,19.2,128.2,12.8
+Sweden,SWE,Europe,2023,BEV,84.0,36.0,276.4,24.0
+Sweden,SWE,Europe,2023,PHEV,56.0,24.0,184.2,16.0
+India,IND,Asia Pacific,2015,BEV,2.3,0.06,2.3,0.34
+India,IND,Asia Pacific,2015,PHEV,0.1,0.0,0.1,0.02
+India,IND,Asia Pacific,2016,BEV,3.8,0.1,6.1,0.57
+India,IND,Asia Pacific,2016,PHEV,0.2,0.01,0.3,0.03
+India,IND,Asia Pacific,2017,BEV,6.8,0.17,12.9,1.03
+India,IND,Asia Pacific,2017,PHEV,0.4,0.01,0.7,0.05
+India,IND,Asia Pacific,2018,BEV,11.4,0.28,24.3,1.71
+India,IND,Asia Pacific,2018,PHEV,0.6,0.02,1.3,0.09
+India,IND,Asia Pacific,2019,BEV,16.7,0.42,41.0,2.51
+India,IND,Asia Pacific,2019,PHEV,0.9,0.02,2.2,0.13
+India,IND,Asia Pacific,2020,BEV,26.6,0.66,67.6,3.99
+India,IND,Asia Pacific,2020,PHEV,1.4,0.04,3.6,0.21
+India,IND,Asia Pacific,2021,BEV,45.6,1.14,113.2,6.84
+India,IND,Asia Pacific,2021,PHEV,2.4,0.06,6.0,0.36
+India,IND,Asia Pacific,2022,BEV,60.8,1.52,174.0,9.12
+India,IND,Asia Pacific,2022,PHEV,3.2,0.08,9.2,0.48
+India,IND,Asia Pacific,2023,BEV,76.0,1.9,250.0,11.4
+India,IND,Asia Pacific,2023,PHEV,4.0,0.1,13.2,0.6
+Canada,CAN,North America,2015,BEV,4.1,0.26,4.1,0.54
+Canada,CAN,North America,2015,PHEV,1.6,0.1,1.6,0.21
+Canada,CAN,North America,2016,BEV,6.8,0.43,10.9,0.9
+Canada,CAN,North America,2016,PHEV,2.7,0.17,4.3,0.35
+Canada,CAN,North America,2017,BEV,12.3,0.78,23.3,1.62
+Canada,CAN,North America,2017,PHEV,4.8,0.3,9.0,0.63
+Canada,CAN,North America,2018,BEV,20.5,1.3,43.8,2.7
+Canada,CAN,North America,2018,PHEV,8.0,0.5,17.0,1.05
+Canada,CAN,North America,2019,BEV,30.1,1.9,73.9,3.96
+Canada,CAN,North America,2019,PHEV,11.7,0.74,28.7,1.54
+Canada,CAN,North America,2020,BEV,47.9,3.02,121.8,6.3
+Canada,CAN,North America,2020,PHEV,18.6,1.18,47.3,2.45
+Canada,CAN,North America,2021,BEV,82.1,5.18,203.8,10.8
+Canada,CAN,North America,2021,PHEV,31.9,2.02,79.3,4.2
+Canada,CAN,North America,2022,BEV,109.4,6.91,313.3,14.4
+Canada,CAN,North America,2022,PHEV,42.6,2.69,121.8,5.6
+Canada,CAN,North America,2023,BEV,136.8,8.64,450.1,18.0
+Canada,CAN,North America,2023,PHEV,53.2,3.36,175.0,7.0
+Japan,JPN,Asia Pacific,2015,BEV,2.1,0.06,2.1,0.84
+Japan,JPN,Asia Pacific,2015,PHEV,0.9,0.03,0.9,0.36
+Japan,JPN,Asia Pacific,2016,BEV,3.5,0.11,5.6,1.4
+Japan,JPN,Asia Pacific,2016,PHEV,1.5,0.05,2.4,0.6
+Japan,JPN,Asia Pacific,2017,BEV,6.3,0.19,11.9,2.52
+Japan,JPN,Asia Pacific,2017,PHEV,2.7,0.08,5.1,1.08
+Japan,JPN,Asia Pacific,2018,BEV,10.5,0.31,22.4,4.2
+Japan,JPN,Asia Pacific,2018,PHEV,4.5,0.14,9.6,1.8
+Japan,JPN,Asia Pacific,2019,BEV,15.4,0.46,37.8,6.16
+Japan,JPN,Asia Pacific,2019,PHEV,6.6,0.2,16.2,2.64
+Japan,JPN,Asia Pacific,2020,BEV,24.5,0.73,62.3,9.8
+Japan,JPN,Asia Pacific,2020,PHEV,10.5,0.32,26.7,4.2
+Japan,JPN,Asia Pacific,2021,BEV,42.0,1.26,104.3,16.8
+Japan,JPN,Asia Pacific,2021,PHEV,18.0,0.54,44.7,7.2
+Japan,JPN,Asia Pacific,2022,BEV,56.0,1.68,160.3,22.4
+Japan,JPN,Asia Pacific,2022,PHEV,24.0,0.72,68.7,9.6
+Japan,JPN,Asia Pacific,2023,BEV,70.0,2.1,230.3,28.0
+Japan,JPN,Asia Pacific,2023,PHEV,30.0,0.9,98.7,12.0
+South Korea,KOR,Asia Pacific,2015,BEV,4.2,0.29,4.2,8.71
+South Korea,KOR,Asia Pacific,2015,PHEV,0.6,0.04,0.6,1.19
+South Korea,KOR,Asia Pacific,2016,BEV,7.0,0.48,11.3,14.52
+South Korea,KOR,Asia Pacific,2016,PHEV,1.0,0.07,1.5,1.98
+South Korea,KOR,Asia Pacific,2017,BEV,12.7,0.87,23.9,26.14
+South Korea,KOR,Asia Pacific,2017,PHEV,1.7,0.12,3.3,3.56
+South Korea,KOR,Asia Pacific,2018,BEV,21.1,1.45,45.1,43.56
+South Korea,KOR,Asia Pacific,2018,PHEV,2.9,0.2,6.1,5.94
+South Korea,KOR,Asia Pacific,2019,BEV,31.0,2.13,76.0,63.89
+South Korea,KOR,Asia Pacific,2019,PHEV,4.2,0.29,10.4,8.71
+South Korea,KOR,Asia Pacific,2020,BEV,49.3,3.39,125.3,101.64
+South Korea,KOR,Asia Pacific,2020,PHEV,6.7,0.46,17.1,13.86
+South Korea,KOR,Asia Pacific,2021,BEV,84.5,5.81,209.8,174.24
+South Korea,KOR,Asia Pacific,2021,PHEV,11.5,0.79,28.6,23.76
+South Korea,KOR,Asia Pacific,2022,BEV,112.6,7.74,322.4,232.32
+South Korea,KOR,Asia Pacific,2022,PHEV,15.4,1.06,44.0,31.68
+South Korea,KOR,Asia Pacific,2023,BEV,140.8,9.68,463.2,290.4
+South Korea,KOR,Asia Pacific,2023,PHEV,19.2,1.32,63.2,39.6
+Brazil,BRA,Latin America,2015,BEV,0.7,0.03,0.7,0.06
+Brazil,BRA,Latin America,2015,PHEV,1.1,0.04,1.1,0.09
+Brazil,BRA,Latin America,2016,BEV,1.2,0.05,1.9,0.1
+Brazil,BRA,Latin America,2016,PHEV,1.8,0.07,2.9,0.15
+Brazil,BRA,Latin America,2017,BEV,2.2,0.09,4.1,0.18
+Brazil,BRA,Latin America,2017,PHEV,3.2,0.13,6.1,0.27
+Brazil,BRA,Latin America,2018,BEV,3.6,0.15,7.7,0.3
+Brazil,BRA,Latin America,2018,PHEV,5.4,0.22,11.5,0.45
+Brazil,BRA,Latin America,2019,BEV,5.3,0.22,13.0,0.44
+Brazil,BRA,Latin America,2019,PHEV,7.9,0.33,19.4,0.66
+Brazil,BRA,Latin America,2020,BEV,8.4,0.35,21.4,0.7
+Brazil,BRA,Latin America,2020,PHEV,12.6,0.53,32.0,1.05
+Brazil,BRA,Latin America,2021,BEV,14.4,0.6,35.8,1.2
+Brazil,BRA,Latin America,2021,PHEV,21.6,0.9,53.6,1.8
+Brazil,BRA,Latin America,2022,BEV,19.2,0.8,55.0,1.6
+Brazil,BRA,Latin America,2022,PHEV,28.8,1.2,82.4,2.4
+Brazil,BRA,Latin America,2023,BEV,24.0,1.0,79.0,2.0
+Brazil,BRA,Latin America,2023,PHEV,36.0,1.5,118.4,3.0
+Australia,AUS,Oceania,2015,BEV,2.5,0.22,2.5,0.15
+Australia,AUS,Oceania,2015,PHEV,0.5,0.05,0.5,0.03
+Australia,AUS,Oceania,2016,BEV,4.1,0.37,6.6,0.25
+Australia,AUS,Oceania,2016,PHEV,0.9,0.08,1.4,0.05
+Australia,AUS,Oceania,2017,BEV,7.4,0.66,13.9,0.44
+Australia,AUS,Oceania,2017,PHEV,1.6,0.15,3.1,0.1
+Australia,AUS,Oceania,2018,BEV,12.3,1.11,26.2,0.74
+Australia,AUS,Oceania,2018,PHEV,2.7,0.24,5.8,0.16
+Australia,AUS,Oceania,2019,BEV,18.0,1.62,44.3,1.08
+Australia,AUS,Oceania,2019,PHEV,4.0,0.36,9.7,0.24
+Australia,AUS,Oceania,2020,BEV,28.7,2.58,73.0,1.72
+Australia,AUS,Oceania,2020,PHEV,6.3,0.57,16.0,0.38
+Australia,AUS,Oceania,2021,BEV,49.2,4.43,122.2,2.95
+Australia,AUS,Oceania,2021,PHEV,10.8,0.97,26.8,0.65
+Australia,AUS,Oceania,2022,BEV,65.6,5.9,187.8,3.94
+Australia,AUS,Oceania,2022,PHEV,14.4,1.3,41.2,0.86
+Australia,AUS,Oceania,2023,BEV,82.0,7.38,269.8,4.92
+Australia,AUS,Oceania,2023,PHEV,18.0,1.62,59.2,1.08
