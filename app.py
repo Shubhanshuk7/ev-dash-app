@@ -12,7 +12,7 @@ def card(id_, label):
     return html.Div([html.Div(label, className="lbl"), html.Div(id=id_, className="val")], className="card")
 
 app.layout = html.Div([
-    html.H2("Global EV Adoption Explorer"),
+    html.H2("Global EV Adoption Explorer- Analysis of Electric Vehicle Adoption Trends"),
     html.Div([
         dcc.Dropdown(sorted(df.region.unique()), multi=True, placeholder="All regions", id="region"),
         dcc.Dropdown(["BEV", "PHEV"], ["BEV", "PHEV"], multi=True, id="pt"),
