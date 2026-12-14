@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Global EV Explorer (Dash on Databricks Apps)
 
 Note: data/ev_global.csv is an **illustrative sample** (approximate IEA-style magnitudes), regenerate with `python generate_data.py`.
@@ -24,3 +25,6 @@ Note: data/ev_global.csv is an **illustrative sample** (approximate IEA-style ma
 - Load CSV into a Unity Catalog table (main.ev.ev_global), set DATA_SOURCE=uc (see data_access.py)
 - Add a SQL warehouse resource to the app and grant the app's service principal SELECT
 - Add forecasting tab, dcc.Store caching, CI/CD with Azure DevOps or GitHub Actions
+=======
+# ev-dash-app
+>>>>>>> a17a1be8317793a379783be9f24f09c2a065d321
